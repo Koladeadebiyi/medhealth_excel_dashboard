@@ -1,19 +1,17 @@
 # MedHealth Medical Network | Executive Performance Dashboard (Excel)
 
-An end-to-end healthcare analytics case study built in Microsoft Excel. This project transforms a messy patient-admissions export into a two-page executive dashboard that helps hospital leadership monitor patient activity, revenue, clinical risk, readmissions, and workforce overtime.
+An healthcare analytics project built in Microsoft Excel. This project transforms a messy patient-admissions export into a two-page executive dashboard that helps hospital leadership monitor patient activity, revenue, clinical risk, readmissions, and workforce overtime.
 
 
 ## Dashboard Preview
 
-Add your exported dashboard screenshots to the `images/` folder using the filenames below.
-
 ### Page 1 — Executive Overview
 
-![Executive Overview Dashboard](C:\Users\kolad\OneDrive\Documents\10Alytics\Excel Project\Excel Class 2\Picture1.png)
+![Executive Overview Dashboard](https://github.com/Koladeadebiyi/medhealth_excel_dashboard/blob/main/Picture1.png)
 
 ### Page 2 — Operations and Workforce
 
-![Operations and Workforce Dashboard](images/dashboard_page2.png)
+![Operations and Workforce Dashboard](https://github.com/Koladeadebiyi/medhealth_excel_dashboard/blob/main/Picture2.png)
 
 ## Business Problem
 
@@ -81,7 +79,7 @@ Eleven PivotTables on a dedicated `Pivot_Tables` worksheet support the dashboard
 | `PT_Risk` | Patient distribution by risk tier |
 | `PT_AgeGroup` | Patient distribution by age group |
 | `PT_Gender` | Gender, average overtime, and average age |
-| `PT_YoY` | Current and prior rolling 12-month KPI comparison |
+
 
 ### 3. Dashboard development
 
@@ -121,17 +119,11 @@ The two dashboard pages combine KPI cards with trend, ranking, and composition c
 - Patients by age group
 - Gender distribution
 
-## Year-over-Year Context
-
-The dashboard compares the **latest 12 months with the preceding 12 months**, rather than comparing calendar years. This avoids misleading comparisons because the dataset contains partial calendar years at the beginning and end of the reporting period.
 
 The comparison is implemented as follows:
 
-1. A named cell, `LatestDate`, stores the latest admission date.
-2. A helper column classifies each record as `Current 12M`, `Prior 12M`, or `Older`.
-3. The `PT_YoY` PivotTable summarises the selected KPIs for the two periods.
-4. A `KPI_Context` worksheet uses `GETPIVOTDATA` to calculate percentage changes, absolute changes, or percentage-point changes.
-5. Conditional formatting communicates whether a movement is favourable or unfavourable.
+1. A `KPI_Context` worksheet uses `GETPIVOTDATA` to calculate percentage changes, absolute changes, or percentage-point changes.
+2. Conditional formatting communicates whether a movement is favourable or unfavourable.
 
 ### Rolling 12-month results
 
@@ -192,8 +184,7 @@ Update the filenames in this structure if your actual workbook or image filename
 1. Download or clone this repository.
 2. Open `workbook/MedHealth_Dashboard.xlsx` in Microsoft Excel 2016 or later.
 3. Navigate to `Dashboard_1` and `Dashboard_2` to explore the dashboards.
-4. To trace a KPI, follow the calculation from the dashboard to `KPI_Context`, then to the relevant PivotTable on `Pivot_Tables`, and finally to the `Patient_Data` table.
-5. If you update the source data, use **Data → Refresh All** to refresh the PivotTables and connected charts.
+4. If you update the source data, use **Data → Refresh All** to refresh the PivotTables and connected charts.
 
 The workbook uses PivotTables and `GETPIVOTDATA` for parts of its reporting logic.
 
@@ -222,11 +213,5 @@ The workbook uses PivotTables and `GETPIVOTDATA` for parts of its reporting logi
 
 **Adebiyi Kolade**
 
-- LinkedIn: [Add your LinkedIn profile URL]
-- GitHub: [Add your GitHub profile URL]
+- LinkedIn: [www.linkedin.com/in/koladeadebiyi]
 
-*Case study framework: 10Alytics Health Tech Analytics.*
-
-## License
-
-Choose and add a licence before describing this repository as open source. If you decide to use the MIT License, add a `LICENSE` file containing the MIT licence text.
