@@ -2,7 +2,6 @@
 
 An end-to-end healthcare analytics case study built in Microsoft Excel. This project transforms a messy patient-admissions export into a two-page executive dashboard that helps hospital leadership monitor patient activity, revenue, clinical risk, readmissions, and workforce overtime.
 
-> **Data notice:** MedHealth Medical Network is a fictional organisation. The dataset is synthetic and contains no real patient information. This project was developed as a healthcare analytics training case study.
 
 ## Dashboard Preview
 
@@ -10,7 +9,7 @@ Add your exported dashboard screenshots to the `images/` folder using the filena
 
 ### Page 1 — Executive Overview
 
-![Executive Overview Dashboard](images/dashboard_page1.png)
+![Executive Overview Dashboard](C:\Users\kolad\OneDrive\Documents\10Alytics\Excel Project\Excel Class 2\Picture1.png)
 
 ### Page 2 — Operations and Workforce
 
